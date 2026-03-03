@@ -1,0 +1,150 @@
+
+<html>
+<head>
+<title>Sanity Test Report</title>
+<style>
+body { font-family: Arial, sans-serif; background: linear-gradient(135deg,#f5f7fa,#c3cfe2); color: #333; margin: 20px; }
+h1, h2 { text-align:center; }
+.summary { display:flex; justify-content:center; gap:20px; margin-bottom:20px; }
+.card { padding:20px; border-radius:10px; width:150px; text-align:center; box-shadow:0 4px 8px rgba(0,0,0,0.2);}
+.pass { background-color:#d4edda; color:#155724;}
+.fail { background-color:#f8d7da; color:#721c24;}
+.total { background-color:#f4f403; color:#000;}
+table { border-collapse: collapse; width:100%; background:#fff; border-radius:10px; overflow:hidden; box-shadow:0 2px 6px rgba(0,0,0,0.1); }
+th, td { border:1px solid #ccc; padding:10px; word-break:break-word; white-space: pre-wrap; }
+td.curl-cell, td.headers-cell { font-family: monospace; max-width: 300px; }
+th { background-color:#007bff; color:#fff; position:sticky; top:0; }
+tr:nth-child(even){background-color:#f9f9f9;}
+tr:hover{background-color:#e0e0e0;}
+.json { white-space: pre-wrap; font-family: monospace; max-height:100px; max-width:500px; overflow-y:auto; background:#f4f4f4; padding:8px; border-radius:4px; color:#333; }
+.toggle { cursor:pointer; color:#007bff; text-decoration:underline; }
+input#searchInput { padding:8px; width:300px; border-radius:5px; border:1px solid #ccc; margin-bottom:10px; }
+</style>
+<script>
+function toggleJson(id){const el=document.getElementById(id); el.style.display=el.style.display==='none'?'block':'none';}
+function filterTable(){const input=document.getElementById("searchInput").value.toUpperCase(); const table=document.getElementById("resultsTable"); const tr=table.getElementsByTagName("tr"); for(let i=1;i<tr.length;i++){ const td=tr[i].getElementsByTagName("td")[0]; tr[i].style.display=td.innerText.toUpperCase().includes(input)?'':'none';}}
+</script>
+</head>
+<body>
+<h1>Sanity Test Report</h1>
+
+<div class="summary">
+<div class="card pass"><h2>1</h2><p>Passed</p></div>
+<div class="card fail"><h2>1</h2><p>Failed</p></div>
+<div class="card total"><h2>2</h2><p>Total APIs</p></div>
+</div>
+
+<div style="text-align:center;">
+<input type="text" id="searchInput" onkeyup="filterTable()" placeholder="Search API / Test Name..."/>
+</div>
+
+<div style="text-align:center; margin:10px 0;">
+<a href="http://localhost:3000/download/excel?file=sanity-result-1767949277889.xlsx" target="_blank">Download Excel Result</a> |
+<a href="http://localhost:3000/download/json?file=sanity-result-1767949277886.json" target="_blank">Download JSON Result</a>
+</div>
+
+<table id="resultsTable">
+<tr>
+<th>API / Test Name</th>
+<th>Curl</th>
+<th>Status</th>
+<th>Response / Error</th>
+<th>Response Headers</th>
+</tr><tr>
+<td>Get Subscriber</td>
+<td class="curl-cell">curl -X GET "https://dqvkp4xxwfxeo.cloudfront.net/moli-subscriber-ms/v1.0/subscriber/get-subscriber?msisdn=6070201684" \
+  -H "Authorization: Bearer eyJraWQiOiJ5a2hVMWpSbDNSTFhRcThVUDhcL3cxSjhLNjJnRVRXZWdUM3V2azduM3p6TT0iLCJhbGciOiJSUzI1NiJ9.eyJzdWIiOiIxOTBzdGgwNzRhZmNlbDNobTEyNGhpMnI3bSIsInRva2VuX3VzZSI6ImFjY2VzcyIsInNjb3BlIjoibW9saS1tc1wvYWxsIG1vbGktYnJlLWVuZ2luZVwvYWxsIG1vbGktcm91dGVyXC9hbGwgbW9saS1kYWlzeVwvYWxsIG1vbGktdGx4MlwvYWxsIG1vbGlcL2FsbCBuZy1jb21tb24tY29uZmlnXC9hbGwgbW9saS1pdnJcL2FsbCIsImF1dGhfdGltZSI6MTc2Nzk0NzM4OSwiaXNzIjoiaHR0cHM6XC9cL2NvZ25pdG8taWRwLmFwLXNvdXRoZWFzdC0xLmFtYXpvbmF3cy5jb21cL2FwLXNvdXRoZWFzdC0xX2p5T0t3YjJ5VyIsImV4cCI6MTc2Nzk1MDk4OSwiaWF0IjoxNzY3OTQ3Mzg5LCJ2ZXJzaW9uIjoyLCJqdGkiOiI3MWI2MTA5ZC0zZmQ1LTQ1OWUtYTU3YS04MjEyYjU4NGE1ZjMiLCJjbGllbnRfaWQiOiIxOTBzdGgwNzRhZmNlbDNobTEyNGhpMnI3bSJ9.JUFBf7WvBEvhI_3sO4RBqZfdVMgBIPsb7Z7eDi_1E9TXS-0wVRGT-69-NnO_0zGRgDJavu7NWqxd1HppFVo7QIH7y8OQMeFv-WfR8GdpVAEZKN3e5sRl4sYqNEN5g9VRb3NnGJfUes7Z76pErdiolcbwF4azL7pUJquYlkN3Meb4DCtrBnote8pYLOyVFB_qjjqMc40YM6_t0y4Lsk8puFECJ3_SpW8BQK99YwiVIch8dq_eBRSjXd2AUp6TMfluAupue3hzRdjcUsUPip6R1W4HnUSJPz_6q9GDjmeBo9u-3OpveTq6KA0EGGyNBbTtfRHJEhGiq1bMwzdn8WOWMw" -s</td>
+<td class="fail">FAIL</td>
+<td><span class="toggle" onclick="toggleJson('json0')">Show/Hide</span>
+<div class="json" id="json0" style="display:none;">{
+  &quot;TestName&quot;: &quot;Get Subscriber&quot;,
+  &quot;Endpoint&quot;: &quot;https://dqvkp4xxwfxeo.cloudfront.net/moli-subscriber-ms/v1.0/subscriber/get-subscriber?msisdn=6070201684&quot;,
+  &quot;Status&quot;: &quot;FAIL&quot;,
+  &quot;Error&quot;: &quot;Request failed with status code 400&quot;,
+  &quot;code&quot;: &quot;ERR_BAD_REQUEST&quot;,
+  &quot;Curl&quot;: &quot;curl -X GET \&quot;https://dqvkp4xxwfxeo.cloudfront.net/moli-subscriber-ms/v1.0/subscriber/get-subscriber?msisdn=6070201684\&quot; \\\n  -H \&quot;Authorization: Bearer eyJraWQiOiJ5a2hVMWpSbDNSTFhRcThVUDhcL3cxSjhLNjJnRVRXZWdUM3V2azduM3p6TT0iLCJhbGciOiJSUzI1NiJ9.eyJzdWIiOiIxOTBzdGgwNzRhZmNlbDNobTEyNGhpMnI3bSIsInRva2VuX3VzZSI6ImFjY2VzcyIsInNjb3BlIjoibW9saS1tc1wvYWxsIG1vbGktYnJlLWVuZ2luZVwvYWxsIG1vbGktcm91dGVyXC9hbGwgbW9saS1kYWlzeVwvYWxsIG1vbGktdGx4MlwvYWxsIG1vbGlcL2FsbCBuZy1jb21tb24tY29uZmlnXC9hbGwgbW9saS1pdnJcL2FsbCIsImF1dGhfdGltZSI6MTc2Nzk0NzM4OSwiaXNzIjoiaHR0cHM6XC9cL2NvZ25pdG8taWRwLmFwLXNvdXRoZWFzdC0xLmFtYXpvbmF3cy5jb21cL2FwLXNvdXRoZWFzdC0xX2p5T0t3YjJ5VyIsImV4cCI6MTc2Nzk1MDk4OSwiaWF0IjoxNzY3OTQ3Mzg5LCJ2ZXJzaW9uIjoyLCJqdGkiOiI3MWI2MTA5ZC0zZmQ1LTQ1OWUtYTU3YS04MjEyYjU4NGE1ZjMiLCJjbGllbnRfaWQiOiIxOTBzdGgwNzRhZmNlbDNobTEyNGhpMnI3bSJ9.JUFBf7WvBEvhI_3sO4RBqZfdVMgBIPsb7Z7eDi_1E9TXS-0wVRGT-69-NnO_0zGRgDJavu7NWqxd1HppFVo7QIH7y8OQMeFv-WfR8GdpVAEZKN3e5sRl4sYqNEN5g9VRb3NnGJfUes7Z76pErdiolcbwF4azL7pUJquYlkN3Meb4DCtrBnote8pYLOyVFB_qjjqMc40YM6_t0y4Lsk8puFECJ3_SpW8BQK99YwiVIch8dq_eBRSjXd2AUp6TMfluAupue3hzRdjcUsUPip6R1W4HnUSJPz_6q9GDjmeBo9u-3OpveTq6KA0EGGyNBbTtfRHJEhGiq1bMwzdn8WOWMw\&quot; -s&quot;,
+  &quot;MoliStatus&quot;: 400,
+  &quot;config&quot;: {
+    &quot;headers&quot;: {
+      &quot;Accept&quot;: &quot;application/json, text/plain, */*&quot;,
+      &quot;Content-Type&quot;: &quot;application/json&quot;,
+      &quot;Authorization&quot;: &quot;eyJraWQiOiJ5a2hVMWpSbDNSTFhRcThVUDhcL3cxSjhLNjJnRVRXZWdUM3V2azduM3p6TT0iLCJhbGciOiJSUzI1NiJ9.eyJzdWIiOiIxOTBzdGgwNzRhZmNlbDNobTEyNGhpMnI3bSIsInRva2VuX3VzZSI6ImFjY2VzcyIsInNjb3BlIjoibW9saS1tc1wvYWxsIG1vbGktYnJlLWVuZ2luZVwvYWxsIG1vbGktcm91dGVyXC9hbGwgbW9saS1kYWlzeVwvYWxsIG1vbGktdGx4MlwvYWxsIG1vbGlcL2FsbCBuZy1jb21tb24tY29uZmlnXC9hbGwgbW9saS1pdnJcL2FsbCIsImF1dGhfdGltZSI6MTc2Nzk0NzM4OSwiaXNzIjoiaHR0cHM6XC9cL2NvZ25pdG8taWRwLmFwLXNvdXRoZWFzdC0xLmFtYXpvbmF3cy5jb21cL2FwLXNvdXRoZWFzdC0xX2p5T0t3YjJ5VyIsImV4cCI6MTc2Nzk1MDk4OSwiaWF0IjoxNzY3OTQ3Mzg5LCJ2ZXJzaW9uIjoyLCJqdGkiOiI3MWI2MTA5ZC0zZmQ1LTQ1OWUtYTU3YS04MjEyYjU4NGE1ZjMiLCJjbGllbnRfaWQiOiIxOTBzdGgwNzRhZmNlbDNobTEyNGhpMnI3bSJ9.JUFBf7WvBEvhI_3sO4RBqZfdVMgBIPsb7Z7eDi_1E9TXS-0wVRGT-69-NnO_0zGRgDJavu7NWqxd1HppFVo7QIH7y8OQMeFv-WfR8GdpVAEZKN3e5sRl4sYqNEN5g9VRb3NnGJfUes7Z76pErdiolcbwF4azL7pUJquYlkN3Meb4DCtrBnote8pYLOyVFB_qjjqMc40YM6_t0y4Lsk8puFECJ3_SpW8BQK99YwiVIch8dq_eBRSjXd2AUp6TMfluAupue3hzRdjcUsUPip6R1W4HnUSJPz_6q9GDjmeBo9u-3OpveTq6KA0EGGyNBbTtfRHJEhGiq1bMwzdn8WOWMw&quot;,
+      &quot;User-Agent&quot;: &quot;axios/1.13.2&quot;,
+      &quot;Accept-Encoding&quot;: &quot;gzip, compress, deflate, br&quot;
+    },
+    &quot;url&quot;: &quot;https://dqvkp4xxwfxeo.cloudfront.net/moli-subscriber-ms/v1.0/subscriber/get-subscriber?msisdn=6070201684&quot;,
+    &quot;method&quot;: &quot;get&quot;,
+    &quot;params&quot;: {}
+  },
+  &quot;ResponseHeaders&quot;: {
+    &quot;content-type&quot;: &quot;application/json&quot;,
+    &quot;content-length&quot;: &quot;276&quot;,
+    &quot;connection&quot;: &quot;keep-alive&quot;,
+    &quot;x-amz-cf-pop&quot;: &quot;DXB52-P2, DXB52-P2&quot;,
+    &quot;date&quot;: &quot;Fri, 09 Jan 2026 09:01:30 GMT&quot;,
+    &quot;x-amzn-trace-id&quot;: &quot;Root=1-6960c3ea-5382803e46024cbc592831e1;Sampled=1;Lineage=1:5d658602:0&quot;,
+    &quot;x-amzn-requestid&quot;: &quot;62213ab7-629e-4f21-86cc-e2361ccf9bd5&quot;,
+    &quot;content-security-policy&quot;: &quot;default-src &#039;none&#039;; frame-ancestors &#039;none&#039;&quot;,
+    &quot;x-amz-apigw-id&quot;: &quot;W6OMrGIBSQ0EJNw=&quot;,
+    &quot;via&quot;: &quot;1.1 d15ce4421e516899de9474eba60fdc86.cloudfront.net (CloudFront), 1.1 0d1a82b387d32cd5b1b4b3134d56ab66.cloudfront.net (CloudFront)&quot;,
+    &quot;x-cache&quot;: &quot;Error from cloudfront&quot;,
+    &quot;x-amz-cf-id&quot;: &quot;toS2m35ncRS3G4DZGiL6I9AC7xryAZe1ngedcWduGUAzv_vgI3k0gw==&quot;,
+    &quot;x-xss-protection&quot;: &quot;1; mode=block&quot;,
+    &quot;x-frame-options&quot;: &quot;SAMEORIGIN&quot;,
+    &quot;referrer-policy&quot;: &quot;strict-origin-when-cross-origin&quot;,
+    &quot;x-content-type-options&quot;: &quot;nosniff&quot;,
+    &quot;strict-transport-security&quot;: &quot;max-age=31536000; includeSubDomains; preload&quot;
+  }
+}</div></td>
+<td class="headers-cell"><span class="toggle" onclick="toggleJson('header0')">Show/Hide</span>
+<div class="json" id="header0" style="display:none;">{
+  &quot;content-type&quot;: &quot;application/json&quot;,
+  &quot;content-length&quot;: &quot;276&quot;,
+  &quot;connection&quot;: &quot;keep-alive&quot;,
+  &quot;x-amz-cf-pop&quot;: &quot;DXB52-P2, DXB52-P2&quot;,
+  &quot;date&quot;: &quot;Fri, 09 Jan 2026 09:01:30 GMT&quot;,
+  &quot;x-amzn-trace-id&quot;: &quot;Root=1-6960c3ea-5382803e46024cbc592831e1;Sampled=1;Lineage=1:5d658602:0&quot;,
+  &quot;x-amzn-requestid&quot;: &quot;62213ab7-629e-4f21-86cc-e2361ccf9bd5&quot;,
+  &quot;content-security-policy&quot;: &quot;default-src &#039;none&#039;; frame-ancestors &#039;none&#039;&quot;,
+  &quot;x-amz-apigw-id&quot;: &quot;W6OMrGIBSQ0EJNw=&quot;,
+  &quot;via&quot;: &quot;1.1 d15ce4421e516899de9474eba60fdc86.cloudfront.net (CloudFront), 1.1 0d1a82b387d32cd5b1b4b3134d56ab66.cloudfront.net (CloudFront)&quot;,
+  &quot;x-cache&quot;: &quot;Error from cloudfront&quot;,
+  &quot;x-amz-cf-id&quot;: &quot;toS2m35ncRS3G4DZGiL6I9AC7xryAZe1ngedcWduGUAzv_vgI3k0gw==&quot;,
+  &quot;x-xss-protection&quot;: &quot;1; mode=block&quot;,
+  &quot;x-frame-options&quot;: &quot;SAMEORIGIN&quot;,
+  &quot;referrer-policy&quot;: &quot;strict-origin-when-cross-origin&quot;,
+  &quot;x-content-type-options&quot;: &quot;nosniff&quot;,
+  &quot;strict-transport-security&quot;: &quot;max-age=31536000; includeSubDomains; preload&quot;
+}</div></td>
+</tr><tr>
+<td>GET Account Structure</td>
+<td class="curl-cell">curl -X GET "https://dqvkp4xxwfxeo.cloudfront.net/moli-customer-ms/v1.0/customer/account-structure?accountNumber=5000002461395&level=account" \
+  -H "Authorization: Bearer eyJraWQiOiJ5a2hVMWpSbDNSTFhRcThVUDhcL3cxSjhLNjJnRVRXZWdUM3V2azduM3p6TT0iLCJhbGciOiJSUzI1NiJ9.eyJzdWIiOiIxOTBzdGgwNzRhZmNlbDNobTEyNGhpMnI3bSIsInRva2VuX3VzZSI6ImFjY2VzcyIsInNjb3BlIjoibW9saS1tc1wvYWxsIG1vbGktYnJlLWVuZ2luZVwvYWxsIG1vbGktcm91dGVyXC9hbGwgbW9saS1kYWlzeVwvYWxsIG1vbGktdGx4MlwvYWxsIG1vbGlcL2FsbCBuZy1jb21tb24tY29uZmlnXC9hbGwgbW9saS1pdnJcL2FsbCIsImF1dGhfdGltZSI6MTc2Nzk0NzM4OSwiaXNzIjoiaHR0cHM6XC9cL2NvZ25pdG8taWRwLmFwLXNvdXRoZWFzdC0xLmFtYXpvbmF3cy5jb21cL2FwLXNvdXRoZWFzdC0xX2p5T0t3YjJ5VyIsImV4cCI6MTc2Nzk1MDk4OSwiaWF0IjoxNzY3OTQ3Mzg5LCJ2ZXJzaW9uIjoyLCJqdGkiOiI3MWI2MTA5ZC0zZmQ1LTQ1OWUtYTU3YS04MjEyYjU4NGE1ZjMiLCJjbGllbnRfaWQiOiIxOTBzdGgwNzRhZmNlbDNobTEyNGhpMnI3bSJ9.JUFBf7WvBEvhI_3sO4RBqZfdVMgBIPsb7Z7eDi_1E9TXS-0wVRGT-69-NnO_0zGRgDJavu7NWqxd1HppFVo7QIH7y8OQMeFv-WfR8GdpVAEZKN3e5sRl4sYqNEN5g9VRb3NnGJfUes7Z76pErdiolcbwF4azL7pUJquYlkN3Meb4DCtrBnote8pYLOyVFB_qjjqMc40YM6_t0y4Lsk8puFECJ3_SpW8BQK99YwiVIch8dq_eBRSjXd2AUp6TMfluAupue3hzRdjcUsUPip6R1W4HnUSJPz_6q9GDjmeBo9u-3OpveTq6KA0EGGyNBbTtfRHJEhGiq1bMwzdn8WOWMw" -s</td>
+<td class="pass">PASS</td>
+<td><span class="toggle" onclick="toggleJson('json1')">Show/Hide</span>
+<div class="json" id="json1" style="display:none;">{
+  &quot;telco&quot;: &quot;DIGI&quot;,
+  &quot;level&quot;: &quot;account&quot;,
+  &quot;structure&quot;: []
+}</div></td>
+<td class="headers-cell"><span class="toggle" onclick="toggleJson('header1')">Show/Hide</span>
+<div class="json" id="header1" style="display:none;">{
+  &quot;content-type&quot;: &quot;application/json&quot;,
+  &quot;content-length&quot;: &quot;49&quot;,
+  &quot;connection&quot;: &quot;keep-alive&quot;,
+  &quot;x-amz-cf-pop&quot;: &quot;DXB52-P2, DXB52-P2&quot;,
+  &quot;date&quot;: &quot;Fri, 09 Jan 2026 09:01:32 GMT&quot;,
+  &quot;x-amzn-trace-id&quot;: &quot;Root=1-6960c3eb-7c2c79e2245bd32261b94e65;Sampled=1;Lineage=1:cb9d7643:0&quot;,
+  &quot;x-amzn-requestid&quot;: &quot;48b1bca0-5928-434f-9af9-37a1a5c32e25&quot;,
+  &quot;content-security-policy&quot;: &quot;default-src &#039;none&#039;; frame-ancestors &#039;none&#039;&quot;,
+  &quot;x-amz-apigw-id&quot;: &quot;W6OM6FL5SQ0EC9g=&quot;,
+  &quot;via&quot;: &quot;1.1 5362128bd2a4c5adfd471dbd9c5e3fc6.cloudfront.net (CloudFront), 1.1 0d1a82b387d32cd5b1b4b3134d56ab66.cloudfront.net (CloudFront)&quot;,
+  &quot;x-cache&quot;: &quot;Miss from cloudfront&quot;,
+  &quot;x-amz-cf-id&quot;: &quot;Upgwh4yjrdl4KtLmlAgJ53OduLNMIeBkYlVkhC8wbpil8OViBALxeQ==&quot;,
+  &quot;x-xss-protection&quot;: &quot;1; mode=block&quot;,
+  &quot;x-frame-options&quot;: &quot;SAMEORIGIN&quot;,
+  &quot;referrer-policy&quot;: &quot;strict-origin-when-cross-origin&quot;,
+  &quot;x-content-type-options&quot;: &quot;nosniff&quot;,
+  &quot;strict-transport-security&quot;: &quot;max-age=31536000; includeSubDomains; preload&quot;
+}</div></td>
+</tr></table></body></html>

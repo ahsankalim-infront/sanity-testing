@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Postman Runner</title>
+  <style>
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: #333; }
+    .header { background-color: #fff; padding: 15px; text-align: center; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+    .header h1 { margin: 0; color: #333; }
+    .container { display: flex; height: calc(100vh - 70px); }
+    .left { flex: 1; padding: 20px; overflow: auto; background-color: #fff; border-right: 1px solid #ddd; }
+    .right { flex: 1; padding: 20px; overflow-y: auto; background-color: #fafafa; position: relative; }
+    h2 { color: #333; border-bottom: 2px solid #007bff; padding-bottom: 5px; }
+    form { margin-bottom: 20px; padding: 20px; background-color: #f8f9fa; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+    form div { margin-bottom: 10px; }
+    label { display: block; margin-bottom: 5px; font-weight: bold; }
+    input[type="file"] { width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px; }
+    button { background-color: #007bff; color: white; border: none; padding: 10px 15px; border-radius: 5px; cursor: pointer; font-size: 14px; transition: background-color 0.3s; }
+    button:hover { background-color: #0056b3; }
+    .clear-btn { position: absolute; top: 20px; right: 20px; background-color: #dc3545; }
+    .clear-btn:hover { background-color: #c82333; }
+    table { width: 100%; border-collapse: collapse; margin-top: 20px; background-color: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 4px rgba(0,0,0,0.1); min-width: 600px; }
+    th, td { border: 1px solid #ddd; padding: 12px; text-align: left; word-wrap: break-word; }
+    th { background-color: #007bff; color: white; font-weight: bold; }
+    tr:nth-child(even) { background-color: #f8f9fa; }
+    tr:hover { background-color: #e9ecef; }
+    .result-item { margin-bottom: 20px; padding: 20px; background-color: #fff; border: 1px solid #ddd; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+    .result-item h3 { margin-top: 0; color: #333; display: flex; align-items: center; }
+    .result-item h3::before { content: '🚀'; margin-right: 10px; }
+    .result-item div { margin-bottom: 15px; }
+    .result-item strong { color: #555; display: block; margin-bottom: 5px; }
+    pre { background-color: #f8f9fa; padding: 15px; border-radius: 5px; overflow-x: auto; border: 1px solid #e9ecef; }
+    .copy-btn { background-color: #28a745; color: white; border: none; padding: 8px 12px; border-radius: 5px; cursor: pointer; margin-top: 10px; transition: background-color 0.3s; }
+    .copy-btn:hover { background-color: #218838; }
+    .endpoint { max-width: 300px; word-break: break-all; }
+    .run-btn { background-color: #17a2b8; }
+    .run-btn:hover { background-color: #138496; }
+    @media (max-width: 768px) {
+      .container { flex-direction: column; height: auto; }
+      .left, .right { flex: none; }
+      .clear-btn { position: static; margin-bottom: 10px; }
+      .header h1 { font-size: 24px; }
+      h2 { font-size: 18px; }
+      table { font-size: 14px; }
+      .result-item { padding: 15px; }
+    }
+    @media (max-width: 480px) {
+      .left, .right { padding: 10px; }
+      .header { padding: 10px; }
+      .header h1 { font-size: 20px; }
+      h2 { font-size: 16px; }
+      th, td { padding: 8px; }
+      button { padding: 8px 12px; font-size: 12px; }
+      .copy-btn { padding: 6px 10px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>🚀 Postman API Runner</h1>
+  </div>
+
+<div class="container">
+  <div class="left">
+    <h2>📤 Upload Collection</h2>
+    <form id="uploadForm">
+      <div>
+        <label for="collection">Collection File:</label>
+        <input type="file" id="collection" name="collection" required />
+      </div>
+      <div>
+        <label for="environment">Environment File:</label>
+        <input type="file" id="environment" name="environment" required />
+      </div>
+      <button type="submit">Upload & Load</button>
+    </form>
+
+    <h2>📋 API List</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Method</th>
+          <th>Endpoint</th>
+          <!-- <th>Body</th> -->
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="apiTable"></tbody>
+    </table>
+  </div>
+
+  <div class="right">
+    <button class="clear-btn" onclick="clearResults()">🗑️ Clear Results</button>
+    <h2>📊 API Results</h2>
+    <div id="results"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

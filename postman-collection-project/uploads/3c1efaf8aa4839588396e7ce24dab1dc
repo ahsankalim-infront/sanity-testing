@@ -1,0 +1,396 @@
+{
+    "name": "moli-preprod4",
+    "values": [
+        {
+            "key": "baseUrl",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "AUTH_CLIENT_ID",
+            "value": "190sth074afcel3hm124hi2r7m",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "AUTH_CLIENT_SECRET",
+            "value": "qv48sl9afi1jc6dt0cmf2r264pjkjq4l85tq86mcm4c6cm83v4l",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "AUTH_TOKEN_URL",
+            "value": "https://moli-staging.auth.ap-southeast-1.amazoncognito.com/token",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "ACCESS_TOKEN",
+            "value": "",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "ACCESS_TOKEN_EXPIRY_TIME",
+            "value": "",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "REQUEST_ID",
+            "value": "",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "TRANSACTION_ID",
+            "value": "",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "SERIAL_NUMBER",
+            "value": "",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "REFERENCE_ID",
+            "value": "",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "MILLOM_CLIENT_ID",
+            "value": "",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "MILLOM_CLIENT_SECRET",
+            "value": "",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "ACCOUNT_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-account",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "NETWORK_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-network",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "INVENTORY_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-inventory",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "SUBSCRIBER_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-subscriber",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "INVOICE_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-invoice",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "ADDON_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-addon",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "CAMPAIGN_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-campaign",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "CUSTOMER_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-customer",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "DEALER_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-dealer",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "ORDER_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-order",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "SIM_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-sim",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "MSISDN_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-msisdn",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "NOTIFICATION_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-notification",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "PRODUCT_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-product",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "TLX_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-tlx",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "VOUCHER_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-voucher",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "PARTY_MS_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-party-ms",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "STOCK_MS_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-stock-ms",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "RESOURCE_INVENTORY_MS_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-resource-inventory-ms",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "PRODUCT_ORDER_MS_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-product-ordering-ms",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "PREPAY_BALANCE_MS_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-prepay-balance-ms",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "PRODUCT_CATALOG_MS_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-product-catalog-ms",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "CUSTOMER_MS_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-customer-ms",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "RESOURCE_POOL_MS_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-resource-pool-ms",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "TLX2_BASE_URL",
+            "value": "https://d6e1z084l6ll0.cloudfront.net",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "SUBSCRIBER_MS_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-subscriber-ms",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "SUBSCRIBER_QUALIFICATION_MS_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-subs-qualification-ms",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "CUSTOMER_QUALIFICATION_MS_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-cust-qualification-ms",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "RESOURCES_MS_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-resources-ms",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "ORDER_MS_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-order-ms",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "NUMBER_PORTABILITY_MS_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-number-portability-ms",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "PRODUCT_ORDERING_MS_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-product-ordering-ms",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "NG_COMMON_CONFIG",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/ng-common-config",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "CAMPAIGN_MS_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-campaign-ms",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "DEALER_MS_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-dealer-ms",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "RESOURCE_CATALOG_MS_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-resource-catalog-ms",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "SERVICE_CONFIG_MS_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-service-config-ms",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "PREPAY_BALANCE_MS",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-prepay-balance-ms",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "SRV_INVENTORY_MS_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-service-inventory-ms",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "VOUCHER_MS_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-voucher-ms",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "ACCESS_TOKEN_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-cognito/oauth2/token",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "CREDIT_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-credit",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "CORPORATE_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-corporate",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "TROUBLE_TICKET_MS_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-trouble-ticket-ms",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "USAGE_MS_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-usage-ms",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "ACCOUNT_MS_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-account-ms",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "CUSTOMER_BILL_MS_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-customer-bill-ms",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "PAYMENT_MS_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-payment-ms",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "OPTASIA_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-optasia",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "PORT_MS_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-port-ms",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "COMMUNICATION_MS_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-communication-ms",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "DIGITAL_IDENTITY_MS_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-digital-identity-ms",
+            "type": "default",
+            "enabled": true
+        },
+        {
+            "key": "BRE_BASE_URL",
+            "value": "https://dqvkp4xxwfxeo.cloudfront.net/moli-bre",
+            "type": "default",
+            "enabled": true
+        }
+    ],
+    "_postman_variable_scope": "environment"
+}

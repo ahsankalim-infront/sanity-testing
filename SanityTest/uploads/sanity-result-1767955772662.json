@@ -1,0 +1,666 @@
+{
+  "Summary": {
+    "noOfPASS": 3,
+    "noOfFAIL": 0,
+    "totalAPIs": 3
+  },
+  "Details": [
+    {
+      "TestCaseResults": {
+        "TestName": "Get Subscriber",
+        "Status": "PASS",
+        "Endpoint": "https://d31yztj5imu3ny.cloudfront.net/moli-subscriber-ms/v1.0/subscriber/get-subscriber?msisdn=6070201684",
+        "Curl": "curl -X GET \"https://d31yztj5imu3ny.cloudfront.net/moli-subscriber-ms/v1.0/subscriber/get-subscriber?msisdn=6070201684\" \\\n  -H \"Authorization: Bearer eyJraWQiOiJ5a2hVMWpSbDNSTFhRcThVUDhcL3cxSjhLNjJnRVRXZWdUM3V2azduM3p6TT0iLCJhbGciOiJSUzI1NiJ9.eyJzdWIiOiIxOTBzdGgwNzRhZmNlbDNobTEyNGhpMnI3bSIsInRva2VuX3VzZSI6ImFjY2VzcyIsInNjb3BlIjoibW9saS1tc1wvYWxsIG1vbGktYnJlLWVuZ2luZVwvYWxsIG1vbGktcm91dGVyXC9hbGwgbW9saS1kYWlzeVwvYWxsIG1vbGktdGx4MlwvYWxsIG1vbGlcL2FsbCBuZy1jb21tb24tY29uZmlnXC9hbGwgbW9saS1pdnJcL2FsbCIsImF1dGhfdGltZSI6MTc2Nzk1NTc4MiwiaXNzIjoiaHR0cHM6XC9cL2NvZ25pdG8taWRwLmFwLXNvdXRoZWFzdC0xLmFtYXpvbmF3cy5jb21cL2FwLXNvdXRoZWFzdC0xX2p5T0t3YjJ5VyIsImV4cCI6MTc2Nzk1OTM4MiwiaWF0IjoxNzY3OTU1NzgyLCJ2ZXJzaW9uIjoyLCJqdGkiOiJhNTJhOWUxOC03YzI5LTQ3NDEtODJmZi04MTc5MTg3ZDcyMzgiLCJjbGllbnRfaWQiOiIxOTBzdGgwNzRhZmNlbDNobTEyNGhpMnI3bSJ9.cnlaT2lPseQ2R7pBcbCQGuygSmR9HtdbJ53CWad52AZNNj5kxXFW84NS97K3I3XAHEXPoas4gK_1hxCACA2hNAz4JWFwWhcCWpqRxYzSoxhVYy_tVa3upqAAv5fUsNgEPmrZHvngeZo0cKr1qk_ahyKDn8Ig1qiA3_yaFf6rJkM-0hk4tKIM1B07j8OTh3oIw03oEgtoduSAfJUfGeAayWom2-_ShQ2U-aF1vRQq1eQoQ4mbc-9HMw3bOsB0m98ixTypsbGfuYWognt1mFJPblisrA0I13vfPJBaexB67HfI9H4MZBeEWhM-hDkOT9gFLG-KD3x7yNrTfRlVsV1-wQ\" -s"
+      },
+      "ResponseHeaders": {
+        "content-type": "application/json",
+        "transfer-encoding": "chunked",
+        "connection": "keep-alive",
+        "via": "1.1 5a08594e03a369aed5654423bed27646.cloudfront.net (CloudFront), 1.1 e398192cbf3033799f300d7d727655d0.cloudfront.net (CloudFront)",
+        "x-amz-cf-pop": "DXB53-P1, DXB53-P1",
+        "date": "Fri, 09 Jan 2026 10:49:43 GMT",
+        "x-amzn-trace-id": "Root=1-6960dd47-57c926a947117a686729a4fd;Sampled=1;Lineage=1:8d299435:0",
+        "x-amzn-requestid": "3e4e0034-c59d-4361-9ad3-1fd3433c9284",
+        "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+        "x-amz-apigw-id": "W6eDNE4gyQ0EPHQ=",
+        "vary": "accept-encoding",
+        "x-cache": "Miss from cloudfront",
+        "x-amz-cf-id": "--u5Ftuasr0n_V2BZbq4B3yWhhWyLV5fQ4LIIrhm72SjqqcDPj9khw==",
+        "x-xss-protection": "1; mode=block",
+        "x-frame-options": "SAMEORIGIN",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-content-type-options": "nosniff",
+        "strict-transport-security": "max-age=31536000; includeSubDomains; preload"
+      },
+      "moliResponse": {
+        "id": "S4042462",
+        "msisdn": "6070201684",
+        "fibreUserName": "070201684@celcomhome",
+        "telco": "DIGI",
+        "status": "Active",
+        "customerStatus": "Active",
+        "activeDate": "2025-05-15T00:00:00",
+        "imsi": "",
+        "iccid": "",
+        "type": "POSTPAID",
+        "isPrincipal": false,
+        "isBillable": true,
+        "billStructure": {
+          "billType": "Itemised",
+          "format": "Paper"
+        },
+        "characteristic": {
+          "customerInfo": [
+            {
+              "id": "C4034688",
+              "type": {
+                "code": "2",
+                "text": "Organization",
+                "rawValue": "ORGANIZATION"
+              },
+              "identification": [
+                {
+                  "identificationType": "BRN",
+                  "identificationId": "B202511111"
+                }
+              ],
+              "title": "Mr.",
+              "name": " CO NBC R five",
+              "givenName": "Testing PreSIT",
+              "accessPartner": "",
+              "familyName": " CO NBC R five",
+              "gender": "",
+              "partyCharacteristic": [
+                {
+                  "name": "customerPartyNo",
+                  "value": "200340713"
+                },
+                {
+                  "name": "contactPartyNo",
+                  "value": "200331453"
+                }
+              ]
+            }
+          ],
+          "accountInfo": [
+            {
+              "id": "A4045231",
+              "value": "BillingAccount"
+            }
+          ],
+          "subscriberInfo": {
+            "subscriberType": [
+              {
+                "code": "2",
+                "text": "Corporate",
+                "rawValue": "20"
+              }
+            ],
+            "telecomType": [
+              {
+                "code": "5",
+                "text": "Fibre Broadband",
+                "rawValue": "Ent_Home_Fibre"
+              }
+            ]
+          },
+          "lifeCycleInfo": {
+            "state": {
+              "status": {
+                "code": "1",
+                "text": "Active",
+                "rawValue": "active"
+              },
+              "reasons": []
+            },
+            "tenure": "239",
+            "terminationDate": ""
+          }
+        },
+        "subscriptions": {
+          "primary": [
+            {
+              "id": "PKG4000120",
+              "name": "Business Fibre Lite 190",
+              "instanceId": "OL4069610PI4377849",
+              "type": "Package",
+              "category": "Digi",
+              "productCharacteristic": [
+                {
+                  "name": "Credit_Limit",
+                  "value": "380"
+                },
+                {
+                  "name": "Hierarchy_Level",
+                  "value": "Standalone"
+                },
+                {
+                  "name": "NOTIFY_ADD_SUB",
+                  "value": "ENT_FB_WC_SMS,ENT_FB_WC_EMAIL"
+                },
+                {
+                  "name": "NOTIFY_RESUME",
+                  "value": "DIGI_WLFB_RESUME_SMS"
+                },
+                {
+                  "name": "PROFILE",
+                  "value": "701"
+                },
+                {
+                  "name": "SPEED",
+                  "value": "500M"
+                },
+                {
+                  "name": "Servicing_Code",
+                  "value": "VIP 5"
+                },
+                {
+                  "name": "creditTreatmentCode",
+                  "value": "72"
+                },
+                {
+                  "name": "displayGroup",
+                  "value": "Fibre"
+                }
+              ],
+              "status": "Active",
+              "startDate": "2025-05-15T00:00:00",
+              "expiryDate": "2037-01-01T07:43:36",
+              "isPackage": true,
+              "isPackageMember": false,
+              "bundledOfferId": "PKG4000120",
+              "catalogName": "",
+              "catalogId": "",
+              "segment": "",
+              "associatedOfferInstanceId": "SI4042834",
+              "productPrice": [
+                {
+                  "id": "610154",
+                  "productComponentRefId": "610154",
+                  "priceType": "RC",
+                  "componentType": "RENTAL",
+                  "unit": "MYR",
+                  "value": 190
+                }
+              ]
+            }
+          ],
+          "addons": [
+            {
+              "id": "BTU8000000",
+              "name": "Broadband Termination Unit(BTU)",
+              "instanceId": "OL4069610PI4377850",
+              "type": "Device",
+              "category": "BTU",
+              "productCharacteristic": [
+                {
+                  "name": "BTU_ID",
+                  "value": "NA"
+                }
+              ],
+              "status": "Active",
+              "startDate": "2025-05-15T00:00:00",
+              "expiryDate": "2037-01-01T07:43:36",
+              "isPackage": true,
+              "isPackageMember": false,
+              "bundledOfferId": "",
+              "catalogName": "",
+              "catalogId": "",
+              "segment": "",
+              "gpi": "",
+              "associatedOfferInstanceId": "SI4042834",
+              "productPrice": []
+            },
+            {
+              "id": "COP8000001",
+              "name": "Fibre Service Core",
+              "instanceId": "OL4069610PI4377851",
+              "type": "Core",
+              "category": "Core",
+              "productCharacteristic": [
+                {
+                  "name": "FATInFiber",
+                  "value": ""
+                },
+                {
+                  "name": "FATName",
+                  "value": ""
+                },
+                {
+                  "name": "FATSize",
+                  "value": ""
+                },
+                {
+                  "name": "FibrePortId",
+                  "value": ""
+                },
+                {
+                  "name": "MessageDescription",
+                  "value": ""
+                },
+                {
+                  "name": "MessageHead",
+                  "value": ""
+                },
+                {
+                  "name": "OLTName",
+                  "value": ""
+                },
+                {
+                  "name": "OLTShelfSlotPort",
+                  "value": ""
+                },
+                {
+                  "name": "PASSWORD",
+                  "value": "U3ZAMTY5NzIx"
+                },
+                {
+                  "name": "SUBSCRIPTION_ID",
+                  "value": ""
+                },
+                {
+                  "name": "USER_NAME",
+                  "value": "070201684@celcomhome"
+                }
+              ],
+              "status": "Active",
+              "startDate": "2025-05-15T00:00:00",
+              "expiryDate": "2037-01-01T07:43:36",
+              "isPackage": true,
+              "isPackageMember": false,
+              "bundledOfferId": "",
+              "catalogName": "",
+              "catalogId": "",
+              "segment": "",
+              "gpi": "",
+              "associatedOfferInstanceId": "SI4042834",
+              "productPrice": []
+            },
+            {
+              "id": "VOIP800000",
+              "name": "Fibre VOIP",
+              "instanceId": "OL4069610PI4377852",
+              "type": "VOIP",
+              "category": "VOIP",
+              "productCharacteristic": [
+                {
+                  "name": "BBE_ID",
+                  "value": ""
+                },
+                {
+                  "name": "FLAGS",
+                  "value": ""
+                },
+                {
+                  "name": "ORDER",
+                  "value": ""
+                },
+                {
+                  "name": "PREFERENCE",
+                  "value": ""
+                },
+                {
+                  "name": "SERVICE",
+                  "value": ""
+                },
+                {
+                  "name": "ZONENAME",
+                  "value": ""
+                }
+              ],
+              "status": "Active",
+              "startDate": "2025-05-15T00:00:00",
+              "expiryDate": "2037-01-01T07:43:36",
+              "isPackage": true,
+              "isPackageMember": false,
+              "bundledOfferId": "",
+              "catalogName": "",
+              "catalogId": "",
+              "segment": "",
+              "gpi": "",
+              "associatedOfferInstanceId": "SI4042834",
+              "productPrice": []
+            },
+            {
+              "id": "RG80000000",
+              "name": "Residential Gateway-H",
+              "instanceId": "OL4069610PI4377855",
+              "type": "BUNDLE",
+              "category": "RGW",
+              "productCharacteristic": [
+                {
+                  "name": "Battery",
+                  "value": ""
+                },
+                {
+                  "name": "Camera_Front",
+                  "value": ""
+                },
+                {
+                  "name": "Camera_Rear",
+                  "value": ""
+                },
+                {
+                  "name": "Device_Brand",
+                  "value": "HUAWEI"
+                },
+                {
+                  "name": "Device_COLOR",
+                  "value": ""
+                },
+                {
+                  "name": "Device_Category",
+                  "value": "FIX"
+                },
+                {
+                  "name": "Device_Model",
+                  "value": "HG253S RGW"
+                },
+                {
+                  "name": "Display_Resolution",
+                  "value": ""
+                },
+                {
+                  "name": "Features",
+                  "value": ""
+                },
+                {
+                  "name": "Network",
+                  "value": ""
+                },
+                {
+                  "name": "Operating_System",
+                  "value": ""
+                },
+                {
+                  "name": "Processor",
+                  "value": ""
+                },
+                {
+                  "name": "RAM",
+                  "value": ""
+                },
+                {
+                  "name": "Servicetype",
+                  "value": ""
+                },
+                {
+                  "name": "Sim_Slots",
+                  "value": ""
+                },
+                {
+                  "name": "Storage",
+                  "value": ""
+                }
+              ],
+              "status": "Active",
+              "startDate": "2025-05-15T00:00:00",
+              "expiryDate": "2037-01-01T07:43:36",
+              "isPackage": true,
+              "isPackageMember": false,
+              "bundledOfferId": "",
+              "catalogName": "",
+              "catalogId": "",
+              "segment": "",
+              "gpi": "",
+              "associatedOfferInstanceId": "SI4042834",
+              "productPrice": []
+            },
+            {
+              "id": "VOIP800001",
+              "name": "VOIP Service",
+              "instanceId": "OL4069610PI4377856",
+              "type": "VOIP_Core",
+              "category": "VOIP_Core",
+              "productCharacteristic": [
+                {
+                  "name": "CAPTPLID",
+                  "value": ""
+                },
+                {
+                  "name": "CHARGTPLID",
+                  "value": ""
+                },
+                {
+                  "name": "DOMAIN",
+                  "value": ""
+                },
+                {
+                  "name": "SUBSCRIPTION_ID",
+                  "value": ""
+                },
+                {
+                  "name": "UserName",
+                  "value": "070201684@celcomhome"
+                },
+                {
+                  "name": "VOBB_NUMBER",
+                  "value": "070201684"
+                }
+              ],
+              "status": "Active",
+              "startDate": "2025-05-15T00:00:00",
+              "expiryDate": "2037-01-01T07:43:36",
+              "isPackage": true,
+              "isPackageMember": false,
+              "bundledOfferId": "",
+              "catalogName": "",
+              "catalogId": "",
+              "segment": "",
+              "gpi": "",
+              "associatedOfferInstanceId": "SI4042834",
+              "productPrice": []
+            },
+            {
+              "id": "BD40000018",
+              "name": "BD: Billing Adj 100 Usage Dis",
+              "instanceId": "OL4145202PI4602371",
+              "type": "Billing_Discount",
+              "category": "Billing_Discount",
+              "productCharacteristic": [],
+              "status": "Active",
+              "startDate": "2026-01-07T21:04:04",
+              "expiryDate": "2037-01-01T00:00:00",
+              "isPackage": true,
+              "isPackageMember": false,
+              "bundledOfferId": "",
+              "catalogName": "",
+              "catalogId": "",
+              "segment": "",
+              "gpi": "",
+              "associatedOfferInstanceId": "SI4042834",
+              "productPrice": [
+                {
+                  "id": "701263",
+                  "productComponentRefId": "701263",
+                  "priceType": "RC",
+                  "componentType": "RENTAL",
+                  "unit": "MYR",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "id": "BD40000064",
+              "name": "BD: Billing Adj Access Fee Dis (50% x 6M)",
+              "instanceId": "OL4145942PI4603252",
+              "type": "Billing_Discount",
+              "category": "Billing_Discount",
+              "productCharacteristic": [],
+              "status": "Active",
+              "startDate": "2026-01-08T13:03:37",
+              "expiryDate": "2026-06-26T00:00:15",
+              "isPackage": true,
+              "isPackageMember": false,
+              "bundledOfferId": "",
+              "catalogName": "",
+              "catalogId": "",
+              "segment": "",
+              "gpi": "",
+              "associatedOfferInstanceId": "SI4042834",
+              "productPrice": [
+                {
+                  "id": "720245",
+                  "productComponentRefId": "720245",
+                  "priceType": "RC",
+                  "componentType": "RENTAL",
+                  "unit": "MYR",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "TestCaseResults": {
+        "TestName": "GET Account Structure",
+        "Status": "PASS",
+        "Endpoint": "https://d31yztj5imu3ny.cloudfront.net/moli-customer-ms/v1.0/customer/account-structure?accountNumber=5000002461395&level=account",
+        "Curl": "curl -X GET \"https://d31yztj5imu3ny.cloudfront.net/moli-customer-ms/v1.0/customer/account-structure?accountNumber=5000002461395&level=account\" \\\n  -H \"Authorization: Bearer eyJraWQiOiJ5a2hVMWpSbDNSTFhRcThVUDhcL3cxSjhLNjJnRVRXZWdUM3V2azduM3p6TT0iLCJhbGciOiJSUzI1NiJ9.eyJzdWIiOiIxOTBzdGgwNzRhZmNlbDNobTEyNGhpMnI3bSIsInRva2VuX3VzZSI6ImFjY2VzcyIsInNjb3BlIjoibW9saS1tc1wvYWxsIG1vbGktYnJlLWVuZ2luZVwvYWxsIG1vbGktcm91dGVyXC9hbGwgbW9saS1kYWlzeVwvYWxsIG1vbGktdGx4MlwvYWxsIG1vbGlcL2FsbCBuZy1jb21tb24tY29uZmlnXC9hbGwgbW9saS1pdnJcL2FsbCIsImF1dGhfdGltZSI6MTc2Nzk1NTc4MiwiaXNzIjoiaHR0cHM6XC9cL2NvZ25pdG8taWRwLmFwLXNvdXRoZWFzdC0xLmFtYXpvbmF3cy5jb21cL2FwLXNvdXRoZWFzdC0xX2p5T0t3YjJ5VyIsImV4cCI6MTc2Nzk1OTM4MiwiaWF0IjoxNzY3OTU1NzgyLCJ2ZXJzaW9uIjoyLCJqdGkiOiJhNTJhOWUxOC03YzI5LTQ3NDEtODJmZi04MTc5MTg3ZDcyMzgiLCJjbGllbnRfaWQiOiIxOTBzdGgwNzRhZmNlbDNobTEyNGhpMnI3bSJ9.cnlaT2lPseQ2R7pBcbCQGuygSmR9HtdbJ53CWad52AZNNj5kxXFW84NS97K3I3XAHEXPoas4gK_1hxCACA2hNAz4JWFwWhcCWpqRxYzSoxhVYy_tVa3upqAAv5fUsNgEPmrZHvngeZo0cKr1qk_ahyKDn8Ig1qiA3_yaFf6rJkM-0hk4tKIM1B07j8OTh3oIw03oEgtoduSAfJUfGeAayWom2-_ShQ2U-aF1vRQq1eQoQ4mbc-9HMw3bOsB0m98ixTypsbGfuYWognt1mFJPblisrA0I13vfPJBaexB67HfI9H4MZBeEWhM-hDkOT9gFLG-KD3x7yNrTfRlVsV1-wQ\" -s"
+      },
+      "ResponseHeaders": {
+        "content-type": "application/json",
+        "transfer-encoding": "chunked",
+        "connection": "keep-alive",
+        "via": "1.1 0688e855d875718680f3b2371bdd0cce.cloudfront.net (CloudFront), 1.1 e398192cbf3033799f300d7d727655d0.cloudfront.net (CloudFront)",
+        "x-amz-cf-pop": "DXB53-P1, DXB53-P1",
+        "date": "Fri, 09 Jan 2026 10:49:45 GMT",
+        "x-amzn-trace-id": "Root=1-6960dd49-187861362aa771621121b101;Sampled=1;Lineage=1:5ec51a3d:0",
+        "x-amzn-requestid": "55ff72c5-516b-4296-aa31-51efab026b89",
+        "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+        "x-amz-apigw-id": "W6eDeEhwSQ0ESdw=",
+        "vary": "accept-encoding",
+        "x-cache": "Miss from cloudfront",
+        "x-amz-cf-id": "zbjt0CMRe3hXLL1tHlFBq3oHGUgUU8IiHulNoD84dgL_E4luJESGgw==",
+        "x-xss-protection": "1; mode=block",
+        "x-frame-options": "SAMEORIGIN",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-content-type-options": "nosniff",
+        "strict-transport-security": "max-age=31536000; includeSubDomains; preload"
+      },
+      "moliResponse": {
+        "telco": "DIGI",
+        "level": "account",
+        "structure": [
+          {
+            "telco": "DIGI",
+            "principal": {
+              "msisdn": "601016512605",
+              "fibreUsername": "",
+              "subscriberStatus": "Active",
+              "payType": "POSTPAID",
+              "accountNumber": "5000002461379",
+              "customerName": "DTE TEST",
+              "referredType": "BillingAccount",
+              "accountTypeCode": "Billing Aggregator",
+              "billStructureMessageGroup": "Personal",
+              "billStructureInsertGroup": "",
+              "cardToken": "sUUqhWjChwmKbfnh",
+              "paymentMethod": "CreditCard",
+              "lifecycleStatus": "",
+              "packageCategory": "Digi",
+              "serviceType": "Retail_Postpaid",
+              "validFor": "2025-02-01 16:20:34.000",
+              "eligibleForConvergence": false,
+              "smeGroupId": "GP37074558076"
+            },
+            "supplementary": [
+              {
+                "msisdn": "601016512629",
+                "fibreUsername": "",
+                "subscriberStatus": "Active",
+                "accountNumber": "5000002461395",
+                "customerName": "DTE TEST",
+                "payType": "Postpaid",
+                "referredType": "BillingAccount",
+                "accountTypeCode": "Billing",
+                "accountRelationShipType": "parent",
+                "accountRelationShipId": "A4027683",
+                "billStructureMessageGroup": "Personal",
+                "billStructureInsertGroup": "",
+                "cardToken": "",
+                "paymentMethod": "Cash",
+                "lifecycleStatus": "",
+                "packageCategory": "Digi",
+                "serviceType": "Retail_Postpaid",
+                "validFor": "2025-10-06 10:44:50.000",
+                "eligibleForConvergence": false,
+                "smeGroupId": "GP37074558076"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "TestCaseResults": {
+        "TestName": "Charges for Business Context",
+        "Status": "PASS",
+        "Endpoint": "https://d31yztj5imu3ny.cloudfront.net/moli-product-catalog-ms/v1.0/product-catalog/charges-for-business-context",
+        "Curl": "curl -X POST \"https://d31yztj5imu3ny.cloudfront.net/moli-product-catalog-ms/v1.0/product-catalog/charges-for-business-context\" \\\n  -H \"Authorization: Bearer eyJraWQiOiJ5a2hVMWpSbDNSTFhRcThVUDhcL3cxSjhLNjJnRVRXZWdUM3V2azduM3p6TT0iLCJhbGciOiJSUzI1NiJ9.eyJzdWIiOiIxOTBzdGgwNzRhZmNlbDNobTEyNGhpMnI3bSIsInRva2VuX3VzZSI6ImFjY2VzcyIsInNjb3BlIjoibW9saS1tc1wvYWxsIG1vbGktYnJlLWVuZ2luZVwvYWxsIG1vbGktcm91dGVyXC9hbGwgbW9saS1kYWlzeVwvYWxsIG1vbGktdGx4MlwvYWxsIG1vbGlcL2FsbCBuZy1jb21tb24tY29uZmlnXC9hbGwgbW9saS1pdnJcL2FsbCIsImF1dGhfdGltZSI6MTc2Nzk1NTc4MiwiaXNzIjoiaHR0cHM6XC9cL2NvZ25pdG8taWRwLmFwLXNvdXRoZWFzdC0xLmFtYXpvbmF3cy5jb21cL2FwLXNvdXRoZWFzdC0xX2p5T0t3YjJ5VyIsImV4cCI6MTc2Nzk1OTM4MiwiaWF0IjoxNzY3OTU1NzgyLCJ2ZXJzaW9uIjoyLCJqdGkiOiJhNTJhOWUxOC03YzI5LTQ3NDEtODJmZi04MTc5MTg3ZDcyMzgiLCJjbGllbnRfaWQiOiIxOTBzdGgwNzRhZmNlbDNobTEyNGhpMnI3bSJ9.cnlaT2lPseQ2R7pBcbCQGuygSmR9HtdbJ53CWad52AZNNj5kxXFW84NS97K3I3XAHEXPoas4gK_1hxCACA2hNAz4JWFwWhcCWpqRxYzSoxhVYy_tVa3upqAAv5fUsNgEPmrZHvngeZo0cKr1qk_ahyKDn8Ig1qiA3_yaFf6rJkM-0hk4tKIM1B07j8OTh3oIw03oEgtoduSAfJUfGeAayWom2-_ShQ2U-aF1vRQq1eQoQ4mbc-9HMw3bOsB0m98ixTypsbGfuYWognt1mFJPblisrA0I13vfPJBaexB67HfI9H4MZBeEWhM-hDkOT9gFLG-KD3x7yNrTfRlVsV1-wQ\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\r\n    \"msisdn\": \"601016501642\",\r\n    \"orderType\": \"SIM Change\",\r\n    \"reason\": \"Lost and Stolen_3 in 1 SIM\",\r\n    \"productOfferingCharacteristic\": [\r\n        {\r\n            \"name\": \"cardType\",\r\n            \"value\": \"Physical\"\r\n        }\r\n    ]\r\n}' -s"
+      },
+      "ResponseHeaders": {
+        "content-type": "application/json",
+        "content-length": "507",
+        "connection": "keep-alive",
+        "x-amz-cf-pop": "DXB53-P1, DXB53-P1",
+        "date": "Fri, 09 Jan 2026 10:49:46 GMT",
+        "x-amzn-trace-id": "Root=1-6960dd4a-095458122b61ba680f1f69b0;Sampled=1;Lineage=1:1c321dbb:0",
+        "x-amzn-requestid": "4ec6fd7d-258a-4648-9894-d6624b5759c4",
+        "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+        "x-amz-apigw-id": "W6eDqGM1SQ0EWEA=",
+        "via": "1.1 0688e855d875718680f3b2371bdd0cce.cloudfront.net (CloudFront), 1.1 e398192cbf3033799f300d7d727655d0.cloudfront.net (CloudFront)",
+        "x-cache": "Miss from cloudfront",
+        "x-amz-cf-id": "sHI3bTpX_BAtLXJ2VDvr7PtU3YzRJtitXStBUfsBEcQp7FDcOH_MOg==",
+        "x-xss-protection": "1; mode=block",
+        "x-frame-options": "SAMEORIGIN",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-content-type-options": "nosniff",
+        "strict-transport-security": "max-age=31536000; includeSubDomains; preload"
+      },
+      "moliResponse": {
+        "0": {
+          "productOffering": {
+            "id": "TF80000001",
+            "name": "Change SIM Fee",
+            "label": "Change SIM Fee",
+            "type": "SIM_Replacement",
+            "subType": "SIM_Replacement",
+            "description": "Change SIM Fee"
+          },
+          "category": [
+            {
+              "name": "Transaction_Fee"
+            }
+          ],
+          "allowedAction": [
+            {
+              "action": "I"
+            }
+          ],
+          "productOfferingPrice": [
+            {
+              "price": {
+                "unit": "MYR",
+                "value": "10.0"
+              },
+              "priceType": "Non-Recurring Charges"
+            }
+          ],
+          "productOfferingPriceDetails": [
+            {
+              "isUpfrontPaymentRequired": true,
+              "upfrontPaymentInd": true,
+              "componentType": "RENTAL"
+            }
+          ],
+          "productSpecification": {
+            "isAlacarte": true
+          }
+        }
+      }
+    }
+  ]
+}

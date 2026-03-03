@@ -1,0 +1,81 @@
+{
+  "Summary": {
+    "noOfPASS": 1,
+    "noOfFAIL": 1,
+    "totalAPIs": 2
+  },
+  "Details": [
+    {
+      "TestName": "Get Subscriber",
+      "Endpoint": "https://dqvkp4xxwfxeo.cloudfront.net/moli-subscriber-ms/v1.0/subscriber/get-subscriber?msisdn=6070201684",
+      "Status": "FAIL",
+      "Error": "Request failed with status code 400",
+      "code": "ERR_BAD_REQUEST",
+      "Curl": "curl -X GET \"https://dqvkp4xxwfxeo.cloudfront.net/moli-subscriber-ms/v1.0/subscriber/get-subscriber?msisdn=6070201684\" \\\n  -H \"Authorization: Bearer eyJraWQiOiJ5a2hVMWpSbDNSTFhRcThVUDhcL3cxSjhLNjJnRVRXZWdUM3V2azduM3p6TT0iLCJhbGciOiJSUzI1NiJ9.eyJzdWIiOiIxOTBzdGgwNzRhZmNlbDNobTEyNGhpMnI3bSIsInRva2VuX3VzZSI6ImFjY2VzcyIsInNjb3BlIjoibW9saS1tc1wvYWxsIG1vbGktYnJlLWVuZ2luZVwvYWxsIG1vbGktcm91dGVyXC9hbGwgbW9saS1kYWlzeVwvYWxsIG1vbGktdGx4MlwvYWxsIG1vbGlcL2FsbCBuZy1jb21tb24tY29uZmlnXC9hbGwgbW9saS1pdnJcL2FsbCIsImF1dGhfdGltZSI6MTc2Nzk0NzM4OSwiaXNzIjoiaHR0cHM6XC9cL2NvZ25pdG8taWRwLmFwLXNvdXRoZWFzdC0xLmFtYXpvbmF3cy5jb21cL2FwLXNvdXRoZWFzdC0xX2p5T0t3YjJ5VyIsImV4cCI6MTc2Nzk1MDk4OSwiaWF0IjoxNzY3OTQ3Mzg5LCJ2ZXJzaW9uIjoyLCJqdGkiOiI3MWI2MTA5ZC0zZmQ1LTQ1OWUtYTU3YS04MjEyYjU4NGE1ZjMiLCJjbGllbnRfaWQiOiIxOTBzdGgwNzRhZmNlbDNobTEyNGhpMnI3bSJ9.JUFBf7WvBEvhI_3sO4RBqZfdVMgBIPsb7Z7eDi_1E9TXS-0wVRGT-69-NnO_0zGRgDJavu7NWqxd1HppFVo7QIH7y8OQMeFv-WfR8GdpVAEZKN3e5sRl4sYqNEN5g9VRb3NnGJfUes7Z76pErdiolcbwF4azL7pUJquYlkN3Meb4DCtrBnote8pYLOyVFB_qjjqMc40YM6_t0y4Lsk8puFECJ3_SpW8BQK99YwiVIch8dq_eBRSjXd2AUp6TMfluAupue3hzRdjcUsUPip6R1W4HnUSJPz_6q9GDjmeBo9u-3OpveTq6KA0EGGyNBbTtfRHJEhGiq1bMwzdn8WOWMw\" -s",
+      "MoliStatus": 400,
+      "config": {
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "Content-Type": "application/json",
+          "Authorization": "eyJraWQiOiJ5a2hVMWpSbDNSTFhRcThVUDhcL3cxSjhLNjJnRVRXZWdUM3V2azduM3p6TT0iLCJhbGciOiJSUzI1NiJ9.eyJzdWIiOiIxOTBzdGgwNzRhZmNlbDNobTEyNGhpMnI3bSIsInRva2VuX3VzZSI6ImFjY2VzcyIsInNjb3BlIjoibW9saS1tc1wvYWxsIG1vbGktYnJlLWVuZ2luZVwvYWxsIG1vbGktcm91dGVyXC9hbGwgbW9saS1kYWlzeVwvYWxsIG1vbGktdGx4MlwvYWxsIG1vbGlcL2FsbCBuZy1jb21tb24tY29uZmlnXC9hbGwgbW9saS1pdnJcL2FsbCIsImF1dGhfdGltZSI6MTc2Nzk0NzM4OSwiaXNzIjoiaHR0cHM6XC9cL2NvZ25pdG8taWRwLmFwLXNvdXRoZWFzdC0xLmFtYXpvbmF3cy5jb21cL2FwLXNvdXRoZWFzdC0xX2p5T0t3YjJ5VyIsImV4cCI6MTc2Nzk1MDk4OSwiaWF0IjoxNzY3OTQ3Mzg5LCJ2ZXJzaW9uIjoyLCJqdGkiOiI3MWI2MTA5ZC0zZmQ1LTQ1OWUtYTU3YS04MjEyYjU4NGE1ZjMiLCJjbGllbnRfaWQiOiIxOTBzdGgwNzRhZmNlbDNobTEyNGhpMnI3bSJ9.JUFBf7WvBEvhI_3sO4RBqZfdVMgBIPsb7Z7eDi_1E9TXS-0wVRGT-69-NnO_0zGRgDJavu7NWqxd1HppFVo7QIH7y8OQMeFv-WfR8GdpVAEZKN3e5sRl4sYqNEN5g9VRb3NnGJfUes7Z76pErdiolcbwF4azL7pUJquYlkN3Meb4DCtrBnote8pYLOyVFB_qjjqMc40YM6_t0y4Lsk8puFECJ3_SpW8BQK99YwiVIch8dq_eBRSjXd2AUp6TMfluAupue3hzRdjcUsUPip6R1W4HnUSJPz_6q9GDjmeBo9u-3OpveTq6KA0EGGyNBbTtfRHJEhGiq1bMwzdn8WOWMw",
+          "User-Agent": "axios/1.13.2",
+          "Accept-Encoding": "gzip, compress, deflate, br"
+        },
+        "url": "https://dqvkp4xxwfxeo.cloudfront.net/moli-subscriber-ms/v1.0/subscriber/get-subscriber?msisdn=6070201684",
+        "method": "get",
+        "params": {}
+      },
+      "ResponseHeaders": {
+        "content-type": "application/json",
+        "content-length": "276",
+        "connection": "keep-alive",
+        "x-amz-cf-pop": "DXB52-P2, DXB52-P2",
+        "date": "Fri, 09 Jan 2026 09:01:30 GMT",
+        "x-amzn-trace-id": "Root=1-6960c3ea-5382803e46024cbc592831e1;Sampled=1;Lineage=1:5d658602:0",
+        "x-amzn-requestid": "62213ab7-629e-4f21-86cc-e2361ccf9bd5",
+        "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+        "x-amz-apigw-id": "W6OMrGIBSQ0EJNw=",
+        "via": "1.1 d15ce4421e516899de9474eba60fdc86.cloudfront.net (CloudFront), 1.1 0d1a82b387d32cd5b1b4b3134d56ab66.cloudfront.net (CloudFront)",
+        "x-cache": "Error from cloudfront",
+        "x-amz-cf-id": "toS2m35ncRS3G4DZGiL6I9AC7xryAZe1ngedcWduGUAzv_vgI3k0gw==",
+        "x-xss-protection": "1; mode=block",
+        "x-frame-options": "SAMEORIGIN",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-content-type-options": "nosniff",
+        "strict-transport-security": "max-age=31536000; includeSubDomains; preload"
+      }
+    },
+    {
+      "TestCaseResults": {
+        "TestName": "GET Account Structure",
+        "Status": "PASS",
+        "Endpoint": "https://dqvkp4xxwfxeo.cloudfront.net/moli-customer-ms/v1.0/customer/account-structure?accountNumber=5000002461395&level=account",
+        "Curl": "curl -X GET \"https://dqvkp4xxwfxeo.cloudfront.net/moli-customer-ms/v1.0/customer/account-structure?accountNumber=5000002461395&level=account\" \\\n  -H \"Authorization: Bearer eyJraWQiOiJ5a2hVMWpSbDNSTFhRcThVUDhcL3cxSjhLNjJnRVRXZWdUM3V2azduM3p6TT0iLCJhbGciOiJSUzI1NiJ9.eyJzdWIiOiIxOTBzdGgwNzRhZmNlbDNobTEyNGhpMnI3bSIsInRva2VuX3VzZSI6ImFjY2VzcyIsInNjb3BlIjoibW9saS1tc1wvYWxsIG1vbGktYnJlLWVuZ2luZVwvYWxsIG1vbGktcm91dGVyXC9hbGwgbW9saS1kYWlzeVwvYWxsIG1vbGktdGx4MlwvYWxsIG1vbGlcL2FsbCBuZy1jb21tb24tY29uZmlnXC9hbGwgbW9saS1pdnJcL2FsbCIsImF1dGhfdGltZSI6MTc2Nzk0NzM4OSwiaXNzIjoiaHR0cHM6XC9cL2NvZ25pdG8taWRwLmFwLXNvdXRoZWFzdC0xLmFtYXpvbmF3cy5jb21cL2FwLXNvdXRoZWFzdC0xX2p5T0t3YjJ5VyIsImV4cCI6MTc2Nzk1MDk4OSwiaWF0IjoxNzY3OTQ3Mzg5LCJ2ZXJzaW9uIjoyLCJqdGkiOiI3MWI2MTA5ZC0zZmQ1LTQ1OWUtYTU3YS04MjEyYjU4NGE1ZjMiLCJjbGllbnRfaWQiOiIxOTBzdGgwNzRhZmNlbDNobTEyNGhpMnI3bSJ9.JUFBf7WvBEvhI_3sO4RBqZfdVMgBIPsb7Z7eDi_1E9TXS-0wVRGT-69-NnO_0zGRgDJavu7NWqxd1HppFVo7QIH7y8OQMeFv-WfR8GdpVAEZKN3e5sRl4sYqNEN5g9VRb3NnGJfUes7Z76pErdiolcbwF4azL7pUJquYlkN3Meb4DCtrBnote8pYLOyVFB_qjjqMc40YM6_t0y4Lsk8puFECJ3_SpW8BQK99YwiVIch8dq_eBRSjXd2AUp6TMfluAupue3hzRdjcUsUPip6R1W4HnUSJPz_6q9GDjmeBo9u-3OpveTq6KA0EGGyNBbTtfRHJEhGiq1bMwzdn8WOWMw\" -s"
+      },
+      "ResponseHeaders": {
+        "content-type": "application/json",
+        "content-length": "49",
+        "connection": "keep-alive",
+        "x-amz-cf-pop": "DXB52-P2, DXB52-P2",
+        "date": "Fri, 09 Jan 2026 09:01:32 GMT",
+        "x-amzn-trace-id": "Root=1-6960c3eb-7c2c79e2245bd32261b94e65;Sampled=1;Lineage=1:cb9d7643:0",
+        "x-amzn-requestid": "48b1bca0-5928-434f-9af9-37a1a5c32e25",
+        "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+        "x-amz-apigw-id": "W6OM6FL5SQ0EC9g=",
+        "via": "1.1 5362128bd2a4c5adfd471dbd9c5e3fc6.cloudfront.net (CloudFront), 1.1 0d1a82b387d32cd5b1b4b3134d56ab66.cloudfront.net (CloudFront)",
+        "x-cache": "Miss from cloudfront",
+        "x-amz-cf-id": "Upgwh4yjrdl4KtLmlAgJ53OduLNMIeBkYlVkhC8wbpil8OViBALxeQ==",
+        "x-xss-protection": "1; mode=block",
+        "x-frame-options": "SAMEORIGIN",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-content-type-options": "nosniff",
+        "strict-transport-security": "max-age=31536000; includeSubDomains; preload"
+      },
+      "moliResponse": {
+        "telco": "DIGI",
+        "level": "account",
+        "structure": []
+      }
+    }
+  ]
+}

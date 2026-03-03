@@ -1,0 +1,76 @@
+/* App Background */
+.app-bg {
+  /* background: #f4f6f9; */
+  background: radial-gradient(circle,rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+/* background: radial-gradient(circle, rgba(238, 174, 202, 1) 0%, rgba(143, 151, 121, 1) 100%); */
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+/* Cards */
+.dashboard-card {
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  border: none;
+}
+
+/* Stat Cards */
+.stat-card {
+  border-radius: 14px;
+  padding: 24px;
+  color: #fff;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,.15);
+}
+.stat-card h2 {
+  margin: 0;
+  font-weight: 700;
+}
+.stat-card span {
+  opacity: 0.9;
+}
+.stat-card.success { background: linear-gradient(135deg, #28a745, #4cd964); }
+.stat-card.danger { background: linear-gradient(135deg, #dc3545, #ff6b6b); }
+.stat-card.info { background: linear-gradient(135deg, #0dcaf0, #339af0); }
+
+/* Table */
+.results-table {
+  max-height: 65vh;
+  overflow-y: auto;
+}
+
+td {
+  max-width: 280px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  vertical-align: top;
+  font-size: 13px;
+}
+
+.curl-cell,
+.response-cell,
+.headers-cell {
+  font-family: monospace;
+  background: #f8f9fa;
+  border-radius: 6px;
+  padding: 8px;
+  max-height: 200px;
+  overflow: auto;
+}
+
+/* Loader */
+#loaderOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(255,255,255,0.92);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  z-index: 9999;
+  font-size: 20px;
+  color: #0d6efd;
+}
+.spinner-border {
+  width: 3rem;
+  height: 3rem;
+}
